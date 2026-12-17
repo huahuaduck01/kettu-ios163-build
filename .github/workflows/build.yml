@@ -9,12 +9,13 @@ on:
         options:
           - macos-26
           - macos-15
+          - macos-26-intel
 permissions:
   contents: read
 jobs:
   package:
     runs-on: ${{ inputs.runner }}
-    timeout-minutes: 55
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
         with:

@@ -20,6 +20,20 @@ index 7d8d44f..dae5371 100644
  				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
  				MARKETING_VERSION = 0.0.10;
  				MTL_ENABLE_DEBUG_INFO = NO;
+diff --git a/Kettu.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved b/Kettu.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+index 60e9f44..34f8016 100644
+--- a/Kettu.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
++++ b/Kettu.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
+@@ -24,8 +24,7 @@
+       "kind" : "remoteSourceControl",
+       "location" : "https://github.com/ChimeHQ/SwiftTreeSitter",
+       "state" : {
+-        "revision" : "08ef81eb8620617b55b08868126707ad72bf754f",
+-        "version" : "0.25.0"
++        "revision" : "08ef81eb8620617b55b08868126707ad72bf754f"
+       }
+     },
+     {
 diff --git a/Kettu/Artifacts/ArtifactSheets.swift b/Kettu/Artifacts/ArtifactSheets.swift
 index a00e6d9..d86dc48 100644
 --- a/Kettu/Artifacts/ArtifactSheets.swift
@@ -589,3 +603,30 @@ index c5a0dff..4b0ead4 100644
      }
      .safeAreaInset(edge: .bottom, spacing: 0) {
        VStack(spacing: 10) { actions() }
+diff --git a/Packages/KettuKit/Package.resolved b/Packages/KettuKit/Package.resolved
+index d0dd2c4..8c92c51 100644
+--- a/Packages/KettuKit/Package.resolved
++++ b/Packages/KettuKit/Package.resolved
+@@ -24,8 +24,7 @@
+       "kind" : "remoteSourceControl",
+       "location" : "https://github.com/ChimeHQ/SwiftTreeSitter",
+       "state" : {
+-        "revision" : "08ef81eb8620617b55b08868126707ad72bf754f",
+-        "version" : "0.25.0"
++        "revision" : "08ef81eb8620617b55b08868126707ad72bf754f"
+       }
+     },
+     {
+diff --git a/Packages/KettuKit/Package.swift b/Packages/KettuKit/Package.swift
+index 392612b..6098a6c 100644
+--- a/Packages/KettuKit/Package.swift
++++ b/Packages/KettuKit/Package.swift
+@@ -15,7 +15,7 @@ let package = Package(
+     .package(url: "https://github.com/pointfreeco/swift-perception", from: "2.0.12"),
+     // 1.19 and later run a build plugin on the library, which Xcode and CI would have to trust.
+     .package(url: "https://github.com/migueldeicaza/SwiftTerm", exact: "1.18.0"),
+-    .package(url: "https://github.com/ChimeHQ/SwiftTreeSitter", exact: "0.25.0"),
++    .package(url: "https://github.com/ChimeHQ/SwiftTreeSitter", revision: "08ef81eb8620617b55b08868126707ad72bf754f"),
+     // Later releases of the JavaScript, Python, YAML and CSS grammars add their scanner only when
+     // the manifest runs in the package's folder, which SwiftPM does not do, and fail to link.
+     .package(url: "https://github.com/tree-sitter/tree-sitter-typescript", exact: "0.23.2"),

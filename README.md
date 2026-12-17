@@ -4,6 +4,8 @@ Unofficial compatibility patch for the native [Kettu iOS app](https://github.com
 
 Changes on 2026-12-18 lower the iOS deployment target to 16.3, use default sheet and scrolling behavior on 16.3, and conditionally configure WKWebView inspection on 16.4 and later. This build is unsigned. Device behavior on 16.3.1 is unverified.
 
+SwiftTreeSitter uses the original locked revision 08ef81e because the upstream 0.25.0 tag was removed.
+
 ## Reproduce on macOS with Xcode 26
 
 Run these commands from this repository. The pinned source and the patch together provide the corresponding modified source. Swift dependencies are specified by the upstream package and lockfiles.
