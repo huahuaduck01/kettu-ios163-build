@@ -1,0 +1,30 @@
+name: Kettu iOS 16.3
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: macos-26
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: uzxz/Kettu_ios
+          ref: 8203cf6ec892fd2a60e7694a78fe0b835e23414d
+          path: source
+          persist-credentials: false
+      - name: Apply compatibility changes
+        working-directory: source
+        run: git apply ../ios163.patch
+      - name: Build for iPhone
+        working-directory: source
+        run: bash ../package.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Kettu-iOS16.3-arm64
+          path: source/ipa-output/*.ipa
+          if-no-files-found: error
+          retention-days: 3
